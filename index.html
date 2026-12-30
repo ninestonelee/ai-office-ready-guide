@@ -41,8 +41,7 @@ h1{font-size:27px;font-weight:800;margin-top:8px}
 .btn:hover{background:var(--blue-deep)}
 .near{margin-top:10px;font-size:15px;line-height:1.5;color:var(--ink-2)}
 .near.warn{padding:10px 12px;border-radius:12px;background:var(--orange-soft);color:var(--ink)}.near.warn li{font-size:15px}
-.get [data-os]>*+*{margin-top:0}.get [data-os]>.agree{margin-top:4px}.get [data-os]>.btn{margin-top:12px}.get [data-os]>.near{margin-top:10px}
-.example{margin:20px 0 0}
+.get [data-os]>*+*{margin-top:0}.get [data-os]>.agree{margin-top:4px}.get [data-os]>.btn{margin-top:12px}.get [data-os]>.near{margin-top:10px}.get [data-os]>.near+.dl{margin-top:14px}.example{margin:20px 0 0}
 .example figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-size:16px;font-weight:700;margin-bottom:6px}
 .example figcaption span{font-size:14px;font-weight:500;color:var(--ink-3)}
 .panes{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;border-radius:16px;background:var(--term-2)}
@@ -153,9 +152,18 @@ footer{color:var(--ink-3);font-size:15px;padding:32px 0 48px}
       <p class="near"><b>애플 실리콘(M1부터) 전용</b>입니다. 약 1MB이고 실행 파일은 없습니다. <b>새 맥에서 처음부터 설치하고 로그인하는 과정은 아직 시험하지 못했습니다.</b></p>
     </div>
     <div data-os="windows" data-card="windows">
-      <button class="dl" type="button" data-download="windows" disabled>윈도우용 내려받기 · 준비 중</button>
+      <p class="near">저희가 만든 파일이 아니라 만든 회사의 공식 페이지입니다. 영어 화면이에요.</p>
+      <a class="btn" href="https://herdr.dev/download/" rel="noopener">허더 공식 윈도우 설치 페이지 열기</a>
+      <a class="btn" href="https://learn.chatgpt.com/docs/codex/cli" rel="noopener">코덱스 공식 윈도우 설치 페이지 열기</a>
+      <ul class="near warn">
+        <li>시험용 PC 한 대에서 백신이 허더를 막은 일이 있고 까닭은 확인 중입니다.</li>
+        <li><b>막거나 경고가 뜨면 넘기지 말고 멈춰 주세요. 보안을 끄거나 예외로 두지 마세요.</b></li>
+        <li>새 윈도우에서 처음부터 설치하는 것은 저희가 시험하지 못했습니다.</li>
+        <li>이것만으로 네 칸이 저절로 켜지지는 않습니다.</li>
+        <li>깔고 싶은 분은 여기서 하시고, 불안하시면 기다리셔도 됩니다.</li>
+      </ul>
+      <button class="dl" type="button" data-download="windows" disabled>AI 사무실 시작 프로그램(저희가 만든 것) · 준비 중</button>
       <p class="near">시작 파일에 회사 서명이 없어 경고가 뜨고, 시험한 컴퓨터 한 대에서 백신이 허더 파일을 막은 일이 있어 확인하고 있습니다. 확인이 끝나면 이 자리에서 받을 수 있게 하겠습니다.</p>
-      <p class="near">그동안 하실 수 있는 준비 세 가지를 아래에 적었습니다.</p>
     </div>
   </div>
   <nav class="go" aria-label="바로 가기">
@@ -282,7 +290,7 @@ footer{color:var(--ink-3);font-size:15px;padding:32px 0 48px}
   <section class="step" data-step="3">
     <header><span class="no">3</span><h3>챗GPT 로그인 확인하기</h3></header>
     <p>본인의 챗GPT 계정으로 로그인이 되는지 봐 두세요. 나중에 코덱스를 켤 때 씁니다.</p>
-    <p><b>여기까지면 충분합니다.</b> 받을 수 있게 되면 이 페이지 맨 위의 단추가 켜집니다.</p>
+    <p><b>여기까지면 충분합니다.</b> 저희가 만든 시작 프로그램을 받을 수 있게 되면 맨 위의 '준비 중' 단추가 켜집니다.</p>
   </section>
   </div>
   <!--/windows-->
